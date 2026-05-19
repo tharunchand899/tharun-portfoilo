@@ -445,8 +445,8 @@ const react = document.querySelector("#react");
 const gsapspan = document.querySelector("#gsap");
 const tailwind = document.querySelector("#tailwind");
 const python = document.querySelector("#python");
-const nextjs = document.querySelector("#nextjs");
-const mongoDB = document.querySelector("#mongoDB");
+const Sql = document.querySelector("#sql");
+// const mongoDB = document.querySelector("#mongoDB");
 
 const arrhomesection3span = [
   htmlcss,
@@ -455,8 +455,8 @@ const arrhomesection3span = [
   gsapspan,
   tailwind,
   python,
-  nextjs,
-  mongoDB,
+  Sql,
+  // mongoDB,
 ];
 
 const homesection3imgpattern1 = document.querySelectorAll(
@@ -521,18 +521,19 @@ python.addEventListener("mouseenter", () => {
     img.style.display = "block";
   });
 });
-nextjs.addEventListener("mouseenter", () => {
+Sql.addEventListener("mouseenter", () => {
   homesection3imgpattern1.forEach((img) => {
-    img.setAttribute("src", "Images/nextjs.png");
+    img.setAttribute("src", "Images/sql-database.png");
     img.style.display = "block";
   });
 });
-mongoDB.addEventListener("mouseenter", () => {
-  homesection3imgpattern1.forEach((img) => {
-    img.setAttribute("src", "Images/mongoDB.png");
-    img.style.display = "block";
-  });
-});
+
+// mongoDB.addEventListener("mouseenter", () => {
+//   homesection3imgpattern1.forEach((img) => {
+//     img.setAttribute("src", "Images/mongoDB.png");
+//     img.style.display = "block";
+//   });
+// });
 
 // HOME SECTION-8
 const homesection8transparentline = document.querySelectorAll(
